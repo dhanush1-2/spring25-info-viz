@@ -1,0 +1,39 @@
+### **Prompt 1: How does O*NET represent time in the education, training, and experiences AND the job zones data sets? What variables are associated with temporal measures?**
+
+O*NET represents time in the education, training, and experience datasets through variables that quantify the duration or level of experience required for specific occupations. These temporal measures are typically associated with scales that describe the time needed for:
+
+1. **Level of Education**: Indicates the years of formal education required for an occupation.
+2. **Related Work Experience**: Specifies the amount of prior work experience needed (e.g., in months or years).
+3. **On-the-Job Training**: Represents the duration of training provided by employers after hiring.
+4. **On-Site Training**: Reflects the time spent learning specific skills directly at the workplace.
+
+In the **Job Zones dataset**, time is implicitly represented through descriptors like "Job Preparation Needed," which outline the cumulative education, training, and experience required for roles within each job zone. 
+
+Key temporal variables include:
+- **data_value**: The numerical value that quantifies the duration or level of experience.
+- **scale_id**: Indicates the type of temporal measure (e.g., importance, level, or frequency).
+- **item_description**: Provides contextual details about the temporal measure, such as the type of training or education.
+
+---
+
+### **Prompt 2: How does the small multiples feature work in a PowerBI visualization? What variable from the education, training, and experience dataset would you try to use to create a small multiple visualization for this report? After testing the small multiple feature, what did you make of the resulting visualizations, and how did it impact your report design?**
+
+The **small multiples feature** in Power BI allows users to display multiple versions of the same visual side by side, broken down by a categorical variable. Each small multiple visual shares the same axes and format, making it easier to compare data across categories while maintaining consistency.
+
+#### Variables to Use:
+For this report, the **occupation titles** (e.g., `occupation_name`) or **scale types** (e.g., `scale_id`) could be used as the categorical variable to create small multiples. For example:
+- **Occupation Name**: Small multiples could display education, training, and experience distributions for each selected occupation.
+- **Scale Type**: Small multiples could show separate visuals for education, work experience, on-the-job training, and on-site training.
+
+#### Testing and Impact:
+After testing the small multiples feature:
+- **Pros**: It allowed for a side-by-side comparison of categories, making it easier to analyze differences in education and training requirements across occupations or scales.
+- **Cons**: The limited space in small multiples can make it challenging to interpret data for a large number of categories (e.g., if too many occupations are selected).
+  
+#### Design Impact:
+To address these limitations, the report design was adjusted to:
+1. **Restrict the number of occupations or scales displayed at once** using slicers.
+2. **Prioritize clarity** by ensuring axis labels and titles were concise and meaningful.
+3. Incorporate **tooltips** to provide additional context without overcrowding the visuals.
+
+This approach ensured the visualizations remained clear, interactive, and user-friendly.
